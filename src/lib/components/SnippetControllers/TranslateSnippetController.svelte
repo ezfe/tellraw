@@ -140,10 +140,10 @@
 		</Row>
 		{#if targetParameterCount > 0}
 			{#if targetParameterCount - snippet.parameters.length > 0}
-				<small
-					>You should add {targetParameterCount - snippet.parameters.length} more parameters, one for
-					each %s in your translation text.</small
-				>
+				<small>
+					You should add {targetParameterCount - snippet.parameters.length} more parameters, one for each
+					%s in your translation text.
+				</small>
 			{/if}
 		{:else}
 			<small>If your translation text has parameters (designated with %s), add one here.</small>
