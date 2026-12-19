@@ -1,0 +1,14 @@
+when:
+  - event: ["push"]
+    branch: ["main"]
+
+engine: "nixery"
+
+dependencies:
+  nixpkgs:
+    - flyctl
+
+steps:
+  - name: deploy
+    command: |
+      flyctl deploy --remote-only

@@ -1,10 +1,7 @@
-import adapterCf from '@sveltejs/adapter-cloudflare';
-import adapterStatic from '@sveltejs/adapter-static';
+import adapter from '@sveltejs/adapter-node';
 import { vitePreprocess } from '@sveltejs/vite-plugin-svelte';
 import { sveltekit } from '@sveltejs/kit/vite';
 import { defineConfig } from 'vite';
-
-const adapter = process.env.CF_PAGES ? adapterCf : adapterStatic;
 
 export default defineConfig({
 	plugins: [
